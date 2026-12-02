@@ -39,7 +39,7 @@ python gui.py
 ```powershell
 python app.py --source media/sample.mp4
 python app.py --source 0
-``
+```
 Press `q` in the OpenCV window to stop.
 
 ## Important limitation
